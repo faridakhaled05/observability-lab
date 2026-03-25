@@ -3,3 +3,5 @@ grafana-data/
 
 # Prometheus data
 prometheus-data/
+.DS_Store
+Icon*
